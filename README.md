@@ -2,9 +2,21 @@
 
 面向 CV、ML、VLM、VLA、Embodied AI 和 Robotics 的学术编辑工作流。它先追踪研究问题、方法与证据，诊断 Introduction 和 Related Work，再组织改稿、学术英文自然化和独立审稿。输出包含可定位的证据缺口、必须修改项、可选优化项和待核事项。
 
+## 安装 Codex Skill
+
+已安装 Node.js 22.20 或更高版本时，在论文项目的根目录运行这条命令。
+
+```sh
+npx --yes skills add galaxyxora-cloud/academic-manuscript-editor --skill academic-manuscript-editor --agent codex --copy --yes
+```
+
+命令会将完整 Skill 及其参考文件装到当前项目的 `.agents/skills/academic-manuscript-editor/`。需要在多个项目中使用时，在命令末尾添加 `--global`。 [安装命令参考](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
+
+也可以手动将本仓库的 [.agents/skills/academic-manuscript-editor](.agents/skills/academic-manuscript-editor) 整个目录复制到论文项目的 `.agents/skills/`。 [Codex Skill 文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
 ## 在 Codex 中使用
 
-在本仓库中打开 Codex，并让它读取论文文件或附件。若在另一个论文仓库工作，可将 [.agents/skills/academic-manuscript-editor](.agents/skills/academic-manuscript-editor) 整个目录复制到该项目的 `.agents/skills/`。该目录和其中的参考文件组成完整 Skill。 [Codex Skill 文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+在论文项目中打开 Codex，并让它读取论文文件或附件。本仓库已包含完整 Skill，在这里打开 Codex 时可直接使用。
 
 启动全文流程时，在论文项目中输入下面这句。
 
