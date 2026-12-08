@@ -35,6 +35,8 @@
 5. 逐章节改稿，检查英文、术语和科学含义。
 6. 从审稿人视角复读改后稿，检查全文一致性。
 
+例如，仿真成功率从 60% 到 64% 对应 4 个百分点的观测差异。如果同时更改了历史帧输入和训练设置，归因于历史帧需要额外对照。完整流程会据此修正可以直接改写的表述，并指出仍需的证据。 [证据审稿示例](.agents/skills/academic-manuscript-editor/references/review-rubric.md#同一结果能支持哪些主张)
+
 ## 学术自然化
 
 第五步包含[学术自然化检查](.agents/skills/academic-manuscript-editor/references/academic-humanization.md)。它将空泛修饰、模板化过渡和重复总结改成基于稿件的具体表达，并对照技术术语、实验条件、数据、引文和主张强度。该模块借鉴 Humanizer，经学术场景适配，附带上游 MIT 许可。 [Humanizer](https://github.com/blader/humanizer) · [上游许可](.agents/skills/academic-manuscript-editor/references/humanizer-MIT.txt)
