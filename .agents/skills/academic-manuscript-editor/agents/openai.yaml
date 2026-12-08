@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术论文写作与审稿"
+  short_description: "从研究问题和实验证据出发，重构论文、润色英文并进行独立审稿"
+  default_prompt: "请使用 $academic-manuscript-editor 对当前论文执行完整的学术质量优化。"
